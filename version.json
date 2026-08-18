@@ -1,9 +1,9 @@
 {
-  "version": "2.1.8",
+  "version": "2.1.9",
   "firmware": "https://raw.githubusercontent.com/sscspoke/iot-environment-monitor/main/firmware.bin",
-  "release_date": "2026-08-02",
+  "release_date": "2026-08-18",
   "mandatory": false,
-  "notes": "Offset features & CLI passcode",
-  "size": 1223264,
-  "md5": "88ec8e5ec5c52836ebeb8d635ac09c20"
+  "notes": "WiFi Enterprise Support",
+  "size": 1256416,
+  "md5": "627a7d119a134cca9b1b648a4b87e03e"
 }
