@@ -1,9 +1,9 @@
 {
-  "version": "2.1.9",
+  "version": "2.2.3",
   "firmware": "https://raw.githubusercontent.com/sscspoke/iot-environment-monitor/main/firmware.bin",
-  "release_date": "2026-08-18",
+  "release_date": "2026-08-26",
   "mandatory": false,
-  "notes": "WiFi Enterprise Support",
-  "size": 1256416,
-  "md5": "627a7d119a134cca9b1b648a4b87e03e"
+  "notes": "WiFi Enterprise and OLED Support",
+  "size": 1300000,
+  "md5": "860eae4122539723921d26808c04db2b"
 }
